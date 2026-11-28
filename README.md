@@ -1,27 +1,28 @@
-# Number-Guessing-Game
-A Python-based number guessing game with easy and hard difficulty levels.
-# Snake Game
+# Number Guessing Game
 
-A classic Snake Game developed using Python and Turtle Graphics as part of my Python learning journey.
+An interactive number guessing game developed using Python. The computer randomly selects a number between 1 and 100, and the player has to guess the correct number within a limited number of attempts.
 
 ## Features
-- Snake movement using arrow keys.
-- Food generation at random positions.
-- Food collision detection.
-- Simple graphical game interface.
-- Continuous snake movement.
+- Random number generation between 1 and 100.
+- Two difficulty levels:
+  - Easy: 10 attempts.
+  - Hard: 5 attempts.
+- Hints indicating whether the guess is too high or too low.
+- Tracks the remaining attempts.
+- Displays win or lose messages.
 
 ## Technologies Used
 - Python
-- Turtle Graphics
+- Random Module
 
 ## Concepts Practiced
-- Object-Oriented Programming (OOP)
-- Classes and Objects
-- Functions and Methods
-- Loops
+- Functions
 - Conditional Statements
-- Keyboard Event Handling
+- While Loops
+- Random Number Generation
+- User Input
+- Return Statements
+- Constants
 
 ## How to Run
 1. Download this repository as a ZIP file.
